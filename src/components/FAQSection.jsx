@@ -4,20 +4,20 @@ import './FAQSection.css';
 
 const faqs = [
   {
-    question: "How does CABLESNAP know when to disconnect?",
-    answer: "CABLESNAP monitors your battery percentage and physically disconnects power when it reaches your preset threshold."
+    question: "How does CABLERONX know when to disconnect?",
+    answer: "CABLERONX monitors your battery percentage and physically disconnects power when it reaches your preset threshold."
   },
   {
     question: "Is it compatible with all fast chargers?",
-    answer: "Yes! CABLESNAP is compatible with standard USB charging adapters and is currently optimized for smartphone charging."
+    answer: "Yes! CABLERONX is compatible with standard USB charging adapters and is currently optimized for smartphone charging."
   },
   {
     question: "Does it work with both iPhone and Android?",
-    answer: "Absolutely. CABLESNAP sits between your power brick and your cable, so it works with USB-C, Lightning, and Micro-USB cables alike."
+    answer: "Absolutely. CABLERONX sits between your power brick and your cable, so it works with USB-C, Lightning, and Micro-USB cables alike."
   },
   {
     question: "Will it wear out my battery?",
-    answer: "Quite the opposite. By preventing your phone from sitting at 100% for hours (trickle charging), CABLESNAP extends your battery's chemical lifespan."
+    answer: "Quite the opposite. By preventing your phone from sitting at 100% for hours (trickle charging), CABLERONX extends your battery's chemical lifespan."
   }
 ];
 
@@ -35,7 +35,7 @@ export default function FAQSection() {
             Frequently Asked <span className="gradient-text">QUESTIONS</span>
           </h2>
           <p className="section-subtitle">
-            Everything you need to know about CABLESNAP and how it protects your tech.
+            Everything you need to know about CABLERONX and how it protects your tech.
           </p>
           <div className="glow-divider" />
         </div>

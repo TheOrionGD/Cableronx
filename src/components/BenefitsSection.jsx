@@ -20,7 +20,7 @@ const BenefitsSection = () => (
             style={{ margin: '0 auto 56px' }}
           >
             From Tiruchirapalli to the world. We understand the high-usage habits of Indian students
-            and professionals—and we built CableSnap specifically to solve their problems.
+            and professionals—and we built Cableronx specifically to solve their problems.
           </p>
 
 

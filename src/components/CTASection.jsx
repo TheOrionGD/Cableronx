@@ -94,7 +94,7 @@ const CTASection = () => (
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <button className="btn btn-primary" style={{ width: '100%' }}>
-              Reserve My CableSnap
+              Reserve My Cableronx
             </button>
             <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-ui)' }}>
               * Limited initial run of 500 units.

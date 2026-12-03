@@ -10,10 +10,10 @@ export default function DemoSection() {
             <Play size={12} fill="currentColor" /> Live Demo
           </div>
           <h2 className="section-title">
-            See <span className="gradient-text">CABLESNAP</span> in Action
+            See <span className="gradient-text">CABLERONX</span> in Action
           </h2>
           <p className="section-subtitle">
-            Watch how CABLESNAP automatically disconnects your charger at the preset battery level —
+            Watch how CABLERONX automatically disconnects your charger at the preset battery level —
             protecting your battery while you sleep.
           </p>
           <div className="glow-divider" />
@@ -30,7 +30,7 @@ export default function DemoSection() {
                 src="https://drive.google.com/file/d/1N3K8rM8hj6P4iCAUWKrWN5rNcs4TrBz4/preview"
                 className="demo-iframe"
                 allow="autoplay"
-                title="CABLESNAP Demo Video"
+                title="CABLERONX Demo Video"
                 allowFullScreen
               />
             </div>
@@ -41,7 +41,7 @@ export default function DemoSection() {
             {[
               { num: '1', title: 'Set Cutoff', desc: 'Select your target battery percentage' },
               { num: '2', title: 'Plug In', desc: 'Connect your charger as usual' },
-              { num: '3', title: 'Sleep Easy', desc: 'CABLESNAP cuts power automatically' },
+              { num: '3', title: 'Sleep Easy', desc: 'CABLERONX cuts power automatically' },
             ].map((item) => (
               <div key={item.num} className="demo-indicator glass-card">
                 <div className="demo-indicator__num">{item.num}</div>

@@ -67,8 +67,8 @@ const HeroSection = () => {
             <div className="hero-visual">
               <div className="hero-glow"></div>
               <img
-                src="/cablesnap_hero_device_1778656769196.png"
-                alt="CableSnap Device — 3D Render with Glowing LED Indicators"
+                src="/cableronx_hero_device_1778656769196.png"
+                alt="Cableronx Device — 3D Render with Glowing LED Indicators"
               />
             </div>
           </div>

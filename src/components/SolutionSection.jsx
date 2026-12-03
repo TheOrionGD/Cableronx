@@ -20,7 +20,7 @@ const features = [
   {
     icon: <Sliders size={22} />,
     title: 'Custom Cut-off Limits',
-    desc: 'Use the CableSnap App to set your charging ceiling (e.g., 80% or 90%) to maximise long-term battery health.',
+    desc: 'Use the Cableronx App to set your charging ceiling (e.g., 80% or 90%) to maximise long-term battery health.',
   },
   {
     icon: <Shield size={22} />,
@@ -75,7 +75,7 @@ const SolutionSection = () => {
           <div className="section-label"><Cable size={14} /> Intelligent Protection</div>
           <h2 className="section-title">Smart Monitoring Meets Physical Action.</h2>
           <p className="section-subtitle" style={{ margin: '0 auto' }}>
-            CableSnap is the only device that combines real-time IoT battery monitoring with a
+            Cableronx is the only device that combines real-time IoT battery monitoring with a
             physical servo ejection mechanism—automating what you keep forgetting to do.
           </p>
         </div>

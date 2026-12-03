@@ -168,7 +168,7 @@ const Footer = () => (
         }}
       >
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', fontFamily: 'var(--font-ui)' }}>
-          &copy; {new Date().getFullYear()} CableSnap. All rights reserved.
+          &copy; {new Date().getFullYear()} Cableronx. All rights reserved.
         </p>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', fontFamily: 'var(--font-ui)' }}>
           Made with ⚡ in Tiruchirapalli, India

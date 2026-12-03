@@ -39,7 +39,7 @@ export default function SpecsSection() {
               Built for <span className="gradient-text">PERFORMANCE</span>
             </h2>
             <p className="section-subtitle">
-              CABLESNAP isn't just a timer — it's a precision-engineered charging regulator designed to meet modern standards.
+              CABLERONX isn't just a timer — it's a precision-engineered charging regulator designed to meet modern standards.
             </p>
             
             <div className="specs-list">

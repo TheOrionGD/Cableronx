@@ -38,7 +38,7 @@ export default function ContactSection() {
           name: form.name,
           email: form.email,
           message: form.message,
-          subject: `New Message from CableSnap: ${form.name}`,
+          subject: `New Message from Cableronx: ${form.name}`,
         }),
       });
 
@@ -62,7 +62,7 @@ export default function ContactSection() {
         <div className="text-center">
           <div className="section-label">📬 Get in Touch</div>
           <h2 className="section-title">
-            Let's Talk <span className="gradient-text">CABLESNAP</span>
+            Let's Talk <span className="gradient-text">CABLERONX</span>
           </h2>
           <p className="section-subtitle">
             Questions, bulk orders, partnerships, or just want to say hello?
@@ -77,18 +77,18 @@ export default function ContactSection() {
             <div className="contact-info__block glass-card">
               <h3 className="contact-info__heading">Contact Details</h3>
 
-              <a href="mailto:cablesnap@gmail.com" className="contact-item">
+              <a href="mailto:cableronx@gmail.com" className="contact-item">
                 <div className="contact-item__icon contact-item__icon--blue">
                   <Mail size={20} />
                 </div>
                 <div>
                   <div className="contact-item__label">Email Us</div>
-                  <div className="contact-item__value">cablesnap@gmail.com</div>
+                  <div className="contact-item__value">cableronx@gmail.com</div>
                 </div>
               </a>
 
               <a
-                href="https://instagram.com/cablesnap_official"
+                href="https://instagram.com/cableronx_official"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-item"
@@ -98,7 +98,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <div className="contact-item__label">Instagram</div>
-                  <div className="contact-item__value">@cablesnap_official</div>
+                  <div className="contact-item__value">@cableronx_official</div>
                 </div>
               </a>
 
@@ -159,7 +159,7 @@ export default function ContactSection() {
                     id="cs-message"
                     name="message"
                     rows={5}
-                    placeholder="Tell us about your interest in CABLESNAP..."
+                    placeholder="Tell us about your interest in CABLERONX..."
                     value={form.message}
                     onChange={handleChange}
                     required
